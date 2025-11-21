@@ -1,0 +1,14 @@
+#Ingnore node_mudules directories
+node_modules/
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore temporary files and folders created by OS
+.DS_Store
+Thumbs.db
+
+# Ignore env files at root level (if you have any)
+.env
+.env.local
